@@ -1,8 +1,13 @@
 # Ex-12-NI-P
 
-_______________________________________________________
 
 Aim
+
+
+_______________________________________________
+
+
+
 
 
 To complete an online Cisco networking course, gain knowledge of network infrastructure and protocols, and obtain a course completion certificate as proof of learning.
@@ -46,7 +51,7 @@ ______________________________________________________
 
 Result:
 
-_______________________________________________________
+___________________________________________________________
 
 
 The certificate of Completion is uploaded successfully.
